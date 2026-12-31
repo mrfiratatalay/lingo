@@ -1,0 +1,7 @@
+/** Kart, saksının rafı olur: saksı üstüne oturur, dalı broşu tutar. */
+function kart10(e, n, tur, dondu) {
+  const k = kelime2(n.dataset.id); kelimeAc(e, k, n.querySelector('.mini'), 'bros'); const ek = e.querySelector('.kelimeEk'); if (!ek || ek.dataset.ev) return; ek.dataset.ev = 1; const z = el('<div class="zemin6"></div>'); z.style.setProperty('--v', 0); z.append(pencereYap9()); ek.prepend(z); z.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, fill: 'backwards' }); const kr = ek.querySelector('.kart');
+  kr.addEventListener('click', ev => { if (ev.target.closest('[aria-label="Kaydet"]')) { const i = kayitli8.findIndex(a => a.id === k.id); i < 0 ? kayitli8.unshift(k) : kayitli8.splice(i, 1); } }); ek.querySelector('[aria-label="Geri"]').addEventListener('click', () => setTimeout(dondu, 280));
+  const kat = el(`<div class="kat8"><div class="kp8">${arka9(tur, false)}</div></div>`), c = tuval3(393, 330); kat.append(c, el(`<div class="kp8">${on9(tur)}</div>`)); kr.prepend(kat); const a = kivrim([[309, 74], [302, 58], [276, 53], [244, 64], [210, 92]], 4), b = kivrim([[327, 74], [350, 68], [371, 86], [377, 130], [373, 180], [379, 232], [375, 280]], 4);
+  canlandir(c, 1.7, u => { const x = c.temiz(); sap8(x, b, ara(.35, 1, u), { k0: 2.5, k1: 1.4, boy: 20, ara: 21, bas: 24, son: 3 }); sap8(x, a, ara(.25, .85, u), { k0: 2.8, k1: 2, boy: 19, ara: 22, bas: 16, son: 34 }); for (const [dx, q, s] of [[-13, -1, 13], [13, 1, 12]]) yap8(x, 318 + dx, 78, s, q, 1); });
+}

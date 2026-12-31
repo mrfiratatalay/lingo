@@ -1,0 +1,27 @@
+/* Taslağın kendi sayfası: liste, telefon çerçevesi, yan yana görünüm. */
+@font-face{font-family:FrT;src:url(../../kaynak/yazi/Fraunces-Text-Regular.ttf)}
+@font-face{font-family:KalamL;src:url(../../kaynak/yazi/Kalam-Light.ttf)}
+#yuva{align-self:start;width:var(--en,393px);height:var(--boy,852px)}
+.tel{width:393px;height:852px;border-radius:52px;box-shadow:0 0 0 9px #211a1c;margin:9px}
+.ekran{position:relative;width:393px;height:852px;border-radius:52px;overflow:hidden;background:#FBF5EC;isolation:isolate;user-select:none;-webkit-user-select:none}
+.durum{position:absolute;z-index:40;left:0;right:0;top:0;height:54px;padding:19px 34px 0 46px;display:flex;justify-content:space-between;font:700 16px Inter;pointer-events:none}
+.durum svg{height:13px;margin-top:5px}
+.kelimeler{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap}
+.kelimeler button,#yanyana,#kapat{border:1.5px solid var(--ink);border-radius:9px;background:#fff;padding:7px 11px;font-weight:700;text-align:left}
+.kelimeler small{display:block;font-weight:400;font-size:12px;color:var(--soluk)}
+.kelimeler button[aria-pressed=true]{background:var(--ink);color:#fff}.kelimeler button[aria-pressed=true] small{color:#fff}
+#yanyana{margin-top:14px;width:100%;text-align:center}
+#dene{color:var(--mavi)}
+#hepsi{position:fixed;inset:0;background:#FBF5EC;overflow:auto;padding:0 28px 28px;z-index:90}
+#hepsi header{display:flex;gap:22px;align-items:center;position:sticky;top:0;background:#FBF5EC;padding:16px 0;z-index:2}
+#hepsi h1{margin:0}
+#izgara{display:grid;grid-template-columns:repeat(auto-fill,218px);gap:28px 22px;justify-content:center}
+.goz{cursor:pointer;font-weight:700}
+.goz .kucuk{font-weight:400;zoom:.53;pointer-events:none}
+.goz>p{padding:8px 6px 0}
+[hidden]{display:none!important}
+/* Alt sekme çubuğu: kitabın kenarındaki dört ayraç */
+.sekme{position:absolute;z-index:30;left:0;right:0;bottom:0;height:82px;background:linear-gradient(#FFFDF7,#FFFDF7);border-top:1.2px solid #2a1a1f80;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:0 12px;align-items:start}
+.sekme span{height:92px;margin-top:10px;border:2px solid var(--ink);border-bottom:0;border-radius:9px 9px 0 0;box-shadow:3px 0 0 var(--ink);font:12.5px Fr;text-align:center;padding-top:4px;background:var(--r)}
+.sekme .acik{margin-top:-13px;font-size:14px;padding-top:27px;background:#F0DCE2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A1A1F' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='m15 15 5 5'/%3E%3C/svg%3E") 50% 6px/19px no-repeat}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

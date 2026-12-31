@@ -1,0 +1,30 @@
+.ikon{display:none!important}.yol>p{min-height:70px}
+.ik2{position:absolute;right:9px;top:51px;z-index:6;width:58px;height:72px;display:grid;place-items:end center;perspective:360px}
+.duzende .ik2{opacity:0;pointer-events:none}
+.ik2 .cv{position:relative;display:block;transform-style:preserve-3d;transition:transform .62s cubic-bezier(.4,.1,.2,1.12)}
+.arka .ik2 .cv,.ik2.arkada .cv{transform:rotateY(180deg)}
+.ik2 .y{position:absolute;inset:0;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden}.ik2 .y+.y{transform:rotateY(180deg)}
+/* kart biçimi: uygulamanın düğmeleri gibi kalın kenarlı, basınca iner */
+.ik2 .kt{width:42px;height:50px;margin-bottom:5px}
+.ik2 .kt .y{border-radius:11px;background:linear-gradient(#DDF3E6,#B9E0CA);box-shadow:0 0 0 1.8px #2A1A1F,0 4px 0 1.8px #2A1A1F,0 9px 9px #4a2c1440;transition:box-shadow .09s,translate .09s;overflow:hidden}
+.ik2 .kt .y+.y{background:linear-gradient(#F9E9E6,#E5B7C1)}
+.ik2 .kt .y::before{content:"";position:absolute;left:50%;top:5px;width:13px;height:4px;margin-left:-6.5px;border-radius:2px;background:#2A1A1F;opacity:.8;z-index:2}
+.ik2 .kt .y::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ffffff80,transparent 42%);pointer-events:none}
+.ik2:active .kt .y{translate:0 4px;box-shadow:0 0 0 1.8px #2A1A1F,0 0 0 1.8px #2A1A1F,0 2px 3px #4a2c1440}
+.ik2 .kt svg{display:block;width:100%;height:100%}.ik2 .kt .harf{font-size:25px;padding:7px 0 0;background:none}.ik2 .kt .portre{margin-top:2px}
+.ik2.pro2 .kt .y{background:linear-gradient(125deg,#D9A441,#FBE7AE 38%,#E2B045 62%,#F6DB90)}.ik2.pro2 .kt .y+.y{background:linear-gradient(#FFF6DB,#F3D695)}.ik2.pro2 .kt .harf{color:#7D5418}
+.ik2 .ipcik{position:absolute;left:50%;top:-1px;width:26px;margin-left:-13px;z-index:0;overflow:visible}
+/* dişli biçimi */
+.ik2 .ds{width:52px;height:56px;margin-bottom:7px}.ik2 .ds svg{display:block;width:52px;height:56px;overflow:visible;filter:drop-shadow(0 4px 3px #4a2c1440)}.ik2 .ds .ust2{transition:transform .09s}.ik2:active .ds .ust2{transform:translateY(4px)}
+.ik2 .ds .kafa{position:absolute;left:14px;top:14px;width:24px;height:24px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1.7px #2A1A1F;transition:translate .09s}.ik2:active .kafa{translate:0 4px}.ik2 .kafa .harf{font-size:14px;padding:0}
+/* ilk dokunuşa kadar arada bir kıpırdar, arkasını azıcık gösterir */
+.ik2.davet .cv{animation:davet 4.6s 1.4s ease-in-out infinite}@keyframes davet{0%,74%,100%{transform:none}80%{transform:translateY(-4px) rotateY(-34deg)}87%{transform:translateY(0) rotateY(16deg)}93%{transform:rotateY(-6deg)}}
+.arka .ik2.davet .cv{animation:none}
+/* yakından */
+.yakin{display:flex;justify-content:space-between;background:#F7EDE0;border-radius:18px;padding:10px 12px 12px;margin:2px 0 14px;text-align:center;font-size:12.5px;font-weight:600;color:#5b4a4e;line-height:1.2}
+.yakin>div{width:25%}.yakin .ik2{position:relative;right:auto;top:auto;margin:0 auto 6px;zoom:1.32}
+/* birine göster */
+.deneme .ust,.deneme #ara,.deneme .yol:not(.sinanan),.deneme .sinanan>:not(.yer){display:none}.deneme #dizi{padding-top:20px}
+.sorgu{text-align:center;font:27px/1.25 Fr;padding:26px 20px 0}.sorgu p{font:600 16px/1.4 Inter;margin-top:8px}.sorgu button{display:inline-block;margin:10px 5px 0;background:#1F4B3C;color:#fff;font:700 15px Inter;border-radius:9px;padding:9px 15px}
+.yol>.oynat[data-goster]{display:block;background:#1F4B3C}.deneme .sinanan>.oynat[data-goster]{display:none}
+.ik2 .ds .kafa svg{width:100%;height:100%;filter:none}

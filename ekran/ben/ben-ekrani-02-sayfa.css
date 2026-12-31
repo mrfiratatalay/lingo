@@ -1,0 +1,36 @@
+@font-face{font-family:Fr;src:url(../../kaynak/yazi/Fraunces-Bold.ttf)}
+@font-face{font-family:FrT;src:url(../../kaynak/yazi/Fraunces-Text-Regular.ttf)}
+@font-face{font-family:Kalam;src:url(../../kaynak/yazi/Kalam-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:400;src:url(../../kaynak/yazi/Inter-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:600;src:url(../../kaynak/yazi/Inter-SemiBold.ttf)}
+@font-face{font-family:Inter;font-weight:700;src:url(../../kaynak/yazi/Inter-Bold.ttf)}
+:root{--ink:#2A1A1F;--bordo:#7A1F3D;--hardal:#E8B04B;--krem:#FBF5EC;--kagit:#FFFDF7;--soluk:#6A5A5E;--mavi:#1F4A8C;
+--altin:linear-gradient(115deg,#B9822B,#F7DF9A 28%,#D9A441 46%,#FFF0BE 62%,#C08A30 82%,#EFCB74)}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{font:15px/1.45 Inter,sans-serif;color:var(--ink);background:#E9E4E1;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--mavi);outline-offset:2px}
+#ortak{position:absolute;width:0;height:0;overflow:hidden}
+.ust{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;padding:14px 28px;background:#fff}
+.ust h1{font:23px/1.2 Fr;margin-right:auto}
+.sec{display:flex;align-items:center;gap:3px;font-size:14px}
+.sec span{color:var(--soluk);margin-right:4px}
+.sec button{padding:6px 11px;border-radius:8px;font-weight:600}
+.sec button:hover{background:#F1ECE9}
+.sec button[aria-pressed=true]{background:var(--ink);color:#fff}
+.foto-koy{font-size:14px;font-weight:600;color:var(--bordo);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.foto-koy input{position:absolute;width:1px;height:1px;opacity:0}
+#isim{font:600 14px Inter;color:var(--ink);border:1px solid #b9adae;border-radius:8px;padding:7px 10px;width:150px}
+#dizi{display:flex;justify-content:center;gap:26px;padding:26px 20px 60px}
+#dizi.tek{gap:50px;align-items:flex-start}
+.ekran{flex:none}
+.ekran .yer{zoom:var(--o,.78)}
+.ekran>h2{font:22px/1.2 Fr;margin:14px 0 4px}
+.ekran>p{color:#4b3d41;max-width:38ch}
+.ekran .buyut{font-weight:700;color:var(--bordo);padding:8px 0}
+.ekran .buyut:hover{text-decoration:underline}
+.tek .ekran{display:grid;grid-template-columns:auto minmax(240px,340px);column-gap:44px;grid-template-rows:auto auto auto 1fr}
+.tek .yer{grid-row:1/5;zoom:1}
+.tek .ekran>h2{font-size:30px}
+@media(max-width:1000px){#dizi{flex-wrap:wrap}}

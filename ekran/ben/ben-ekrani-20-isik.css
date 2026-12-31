@@ -1,0 +1,17 @@
+.yol>p{min-height:70px}
+/* ışık: arkadaşın arkasından doğar, ayarlara varmadan söner */
+.isikk{position:absolute;left:0;top:0;width:306px;height:290px;overflow:hidden;-webkit-mask:linear-gradient(#000 62%,transparent 94%);mask:linear-gradient(#000 62%,transparent 94%)}
+.isikk .don{position:absolute;left:-147px;top:-190px;width:600px;height:600px;animation:donis 110s linear infinite}
+.isikk .hal{position:absolute;left:3px;top:-40px;width:300px;height:300px}
+.ykat{position:absolute;inset:0;pointer-events:none}.ykat path{transform-box:fill-box;transform-origin:center;animation:pir 3.6s ease-in-out infinite}@keyframes pir{0%,100%{opacity:.25;scale:.65}50%{opacity:1;scale:1}}
+.tamb .hayv>div{clip-path:none!important}
+/* an: koçan kopmaz, altın bileti soldan sağa boyar */
+.an .tamb .kocan{animation:none}
+.an .tamb .yaldizla{animation:yal2 1.05s .6s cubic-bezier(.45,0,.4,1) both}@keyframes yal2{from{clip-path:inset(-20px 306px -20px -20px)}to{clip-path:inset(-20px -20px -20px -20px)}}
+.ucis{position:absolute;left:-40px;top:112px;width:34px;height:146px;background:linear-gradient(90deg,transparent,#FFFBE6 45%,#fff 55%,transparent);filter:blur(3px);rotate:-2.5deg;opacity:0}
+.an .ucis{animation:uc 1.05s .6s cubic-bezier(.45,0,.4,1)}@keyframes uc{0%{opacity:0;translate:46px 0}12%,88%{opacity:1}100%{opacity:0;translate:324px 0}}
+.an .isikk{animation:isikac 1s 1.25s cubic-bezier(.2,.8,.3,1) both}@keyframes isikac{from{opacity:0;clip-path:circle(0 at 50% 32%)}to{opacity:1;clip-path:circle(100% at 50% 32%)}}
+.an .patla{animation:patla 1.75s 1.2s ease-out both}@keyframes patla{0%{opacity:0;clip-path:circle(0 at 50% 32%)}32%{opacity:1;clip-path:circle(100% at 50% 32%)}58%{opacity:1}100%{opacity:0;clip-path:circle(100% at 50% 32%)}}
+.an .ykat{animation:belirs .7s 1.5s both}
+.an .eskiyuz{animation:git2 .12s 1.45s forwards}@keyframes git2{to{opacity:0}}.an .yeniyuz{animation:belirs .12s 1.42s both,hopla .85s 1.5s cubic-bezier(.3,.7,.4,1)}@keyframes hopla{22%{translate:0 -13px;rotate:-4deg}45%{translate:0 1px}65%{translate:0 -7px;rotate:3deg}85%{translate:0 0;rotate:0deg}}
+.an .bilet3.hop{animation:bhop .6s 1.5s cubic-bezier(.3,.7,.4,1)}@keyframes bhop{35%{scale:1.045}70%{scale:.99}}

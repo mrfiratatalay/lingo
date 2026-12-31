@@ -1,0 +1,34 @@
+/* 3. tur: kelime ekranının dili. Mürekkep kontur, sıcak zemin, şeftali-gül-hardal. */
+.ekran{background:radial-gradient(circle at 30% 6%,#FFFDF6,#FBF3E4 50%,#F6E7CE)}
+.app3{left:20px;right:20px;top:62px;height:52px;padding:0 8px 0 16px;background:#fff;border:2px solid var(--ink);border-radius:17px;box-shadow:0 4px 0 var(--ink);z-index:10}.app3 input{font:700 17px Inter}.app3 input::placeholder{color:#9a8b8f;font-weight:400}
+.kenar3{position:absolute;right:0;top:0;width:120px;height:780px;z-index:9;pointer-events:none}.kenar3 svg{overflow:visible}.tut3{position:absolute;right:0;top:126px;width:42px;height:628px;pointer-events:auto;touch-action:none;cursor:pointer;outline-offset:-4px}
+.kok3{fill:none;stroke:#8C9C76;stroke-width:2;stroke-linecap:round}.h3 text{font:700 11px Inter;fill:#6A5A5E;text-anchor:middle}.acan3 text{font:16px Fr;fill:#2A1A1F;text-anchor:middle}.acan3 circle{fill:#FFF9EF;stroke:#D6A045;stroke-width:1.6}.acan3 image{filter:drop-shadow(0 2px 2px #6b3d1c40)}
+.satir3{display:block;border:0;background:none;padding:6px 0;text-align:left;width:100%}.satir3 b{display:inline-block;font:23px/1.18 Fr;color:var(--ink);padding:0 5px;margin:0 -5px;border-radius:5px;background:linear-gradient(#F6D48A,#F6D48A) 0 60%/0 80% no-repeat;transition:background-size .5s .1s}
+.satir3 span{display:block;font:15px/1.35 Inter;color:var(--soluk);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}.satir3.fosfor b{background-size:100% 80%}.satir3:active b{color:var(--bordo)}
+.sis3{position:absolute;left:0;right:0;top:0;height:134px;background:linear-gradient(#FFFCF4 84%,#FFFCF400);z-index:5;pointer-events:none}
+/* 1 çiçekli kitap */
+.kit3{position:absolute;left:28px;top:170px;width:312px;height:516px;perspective:1700px;perspective-origin:20% 50%;transition:left .8s,top .8s,width .8s,height .8s;transition-timing-function:cubic-bezier(.45,.05,.25,1);z-index:4}
+.acik3b{left:14px;top:134px;width:334px;height:628px}
+.govde3{position:absolute;inset:5px 0 0 4px;border:2px solid var(--ink);border-radius:5px 12px 14px 5px;background:repeating-linear-gradient(90deg,#fff 0 2px,#EFE0CC 2px 3px);box-shadow:0 6px 0 var(--ink);transition:inset .8s,border-radius .8s;perspective:1700px;overflow:hidden;touch-action:pan-y}.acik3b .govde3{inset:0;border-radius:10px 24px 24px 10px}
+.yap3b{position:absolute;inset:0;background:linear-gradient(90deg,#7a4a2a1f,#0000 26px),#FFFEFB;transform-origin:0 50%;overflow:hidden;border-right:1px solid #e9dccb}.yap3b canvas{position:absolute;left:0;top:0}
+.kit3:not(.acik3b) .yap3b{visibility:hidden;transition:visibility 0s .5s}
+.bas3{position:absolute;right:34px;top:22px;font:58px/1 Fr;color:#A83F57}
+.orta3{position:absolute;left:46px;right:30px;top:112px;display:grid;gap:12px}.orta3 .satir3 b{font-size:25px}
+.no3{position:absolute;left:46px;bottom:22px;font:700 13px Inter;color:var(--soluk)}
+.kapak3{position:absolute;inset:0 7px 6px 0;transform-style:preserve-3d;transform-origin:0 50%;transition:transform .9s cubic-bezier(.45,.05,.3,1),inset .8s;z-index:6;cursor:pointer}.acik3b .kapak3{transform:rotateY(-174deg);pointer-events:none}
+.kit3:not(.acik3b) .kapak3{animation:nefes3 4s 1.4s infinite ease-in-out}@keyframes nefes3{0%,60%,100%{transform:none}78%{transform:rotateY(-8deg)}}
+.on3,.ic3{position:absolute;inset:0;border:2px solid var(--ink);border-radius:7px 16px 16px 7px;backface-visibility:hidden;overflow:hidden}.ic3{transform:rotateY(180deg);background:#F9E3D6}
+.on3{background:linear-gradient(90deg,#c9656f 0 20px,#2A1A1F 20px 21.500px,#0000 21.500px),repeating-linear-gradient(0deg,#ffffff38 0 1px,#0000 1px 3px),repeating-linear-gradient(90deg,#c9656f12 0 1px,#0000 1px 3px),linear-gradient(150deg,#FDEBDD,#F8D6C8)}
+.on3 canvas{position:absolute;left:0;top:0}.gul3{position:absolute;left:102px;top:146px}.ad3{position:absolute;left:22px;right:0;top:362px;text-align:center;font:46px/1 Fr;color:var(--bordo)}
+.serit3{position:absolute;left:auto;right:auto;left:188px;top:-2px;width:20px;height:0;border:0;padding:0;background:#EBB750;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);z-index:7;transition:height .2s}.acik3b .serit3{height:66px;transition:height .4s .8s}.serit3::before{content:"";position:absolute;inset:-12px}
+/* 2 harften inen dal */
+.hd3{position:absolute;inset:0}.kay3{position:absolute;inset:0;overflow:auto;scrollbar-width:none}.kay3 canvas,.tc3 canvas{position:sticky;top:0;display:block;margin-bottom:-784px;pointer-events:none}.soz3b{position:relative}.soz3b .satir3{position:absolute;left:130px;width:218px}
+/* 3 çelenk */
+.cl3{position:absolute;inset:0}.cl3 canvas{position:absolute;left:0;top:0;touch-action:none;cursor:grab}.liste3{position:absolute;left:40px;right:40px;top:492px;bottom:82px;overflow:auto;scrollbar-width:none;padding:12px 0 40px;text-align:center;mask:linear-gradient(#0000,#000 16px,#000 82%,#0000)}.liste3 .satir3{text-align:center;padding:8px 0}
+/* 4 her kelime bir çiçek */
+.tc3{position:absolute;inset:0;overflow:auto;scrollbar-width:none;scroll-snap-type:y mandatory}.tc3::after{content:"";position:absolute;top:0;width:1px;height:calc(var(--h) + 94px)}
+.durak3{position:absolute;left:0;width:352px;height:690px;scroll-snap-align:start}.cic3{position:absolute;border:0;background:none;padding:0}.cic3 .mini{filter:drop-shadow(0 8px 8px #6b3d1c50)}
+.yaz3{position:absolute;left:126px;width:212px;top:456px;cursor:pointer}.yaz3 b{display:block;font-family:Fr;font-weight:400;line-height:1.08;color:var(--bordo)}.yaz3 span{display:block;font:17px/1.4 Inter;color:var(--soluk);margin-top:8px}
+/* kapağın içinde dal: sayfa ekranı doldurur */
+.tam3.acik3b{left:0;top:0;width:393px;height:784px}.tam3 .govde3 .hd3{opacity:0;transition:opacity .2s}.tam3.acik3b .hd3{opacity:1;transition:opacity .4s .35s}.tam3.acik3b .govde3{border-color:#0000;border-radius:0;box-shadow:none;background:radial-gradient(circle at 30% 6%,#FFFDF6,#FBF3E4 50%,#F6E7CE)}
+.tam3 .govde3 .hd3{inset:-2px}.tam3 .serit3{left:auto;right:58px;top:112px}

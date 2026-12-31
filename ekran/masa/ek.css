@@ -1,0 +1,14 @@
+html,body{background:#DDBB8B!important}
+#yuva,#tel{position:absolute;left:0;top:0;width:402px!important;height:874px!important;padding:0;background:none;border-radius:0;transform:none!important}
+#ekran{border-radius:0;touch-action:none}#durumCubugu,#altBar,#kavanoz,.centik.sol,#kavanozKose .tuval{display:none!important}
+#sahne{transition:none}
+.k .say{padding-top:12px}
+/* Deste bitince boş yer: uygulamadaki kesik çizgili alan ve "Yeni deste" */
+#bosYer{position:absolute;left:66px;top:143px;width:268px;height:355px;border:2.600px solid #2a1a1f52;border-radius:36px;background:repeating-linear-gradient(135deg,#2a1a1f14 0 12px,#fff0 0 32px),#fff6df66;display:none;place-items:center}
+#yeni{border:2.600px solid var(--ink);border-radius:30px;background:var(--kagit);box-shadow:0 6px 0 var(--ink);height:48px;padding:0 19px 0 5px;display:flex;align-items:center;gap:11px;font:700 18px Inter;color:var(--ink)}#yeni:active{translate:0 4px;box-shadow:0 2px 0 var(--ink)}
+#yeni i{width:38px;height:38px;border-radius:50%;background:var(--bordo);display:grid;place-items:center}#yeni svg{width:15px}
+#plan{position:absolute;left:0;right:0;top:518px;text-align:center;display:none}#plan span{display:inline-block;background:#fff6e2a8;border-radius:16px;padding:6px 13px;font:600 14px Inter;color:#3B2414}
+.bitti #bosYer{display:grid}.bitti #plan{display:block}.bitti #deste{visibility:hidden}
+#sahne .kose,#nokta{transition:opacity .3s}.bosalt .kose,.bosalt #nokta,.kavAcik #nokta{opacity:0;pointer-events:none}
+.gelir #deste{animation:gelir .65s ease-out both}@keyframes gelir{from{translate:0 620px;rotate:9deg}75%{translate:0 -14px;rotate:-1deg}}
+#deste{cursor:pointer}#deste:active .k.ust{translate:0 3px}

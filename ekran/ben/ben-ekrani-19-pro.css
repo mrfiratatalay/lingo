@@ -1,0 +1,31 @@
+.yol>p{min-height:92px}
+.nane2{background:linear-gradient(#C9E6D6,#E6F4EA 56%,#FCFDF8);--y:#1F4B3C;--s:#4F6F62;--k:#ffffffd8}
+.nane2 .resim,.nane2 .resim>*{pointer-events:none}.nane2 .resim{pointer-events:auto}
+.kat{position:absolute;inset:0}.kat>*{position:absolute}.kat svg{overflow:visible}
+.hayv{filter:drop-shadow(0 4px 4px #1f4b3c40)}
+.bilet3{left:20px;top:121px;transform:rotate(-2.5deg);transform-origin:50% 50%;filter:drop-shadow(0 7px 7px #1f4b3c40)}
+.parlak{background:linear-gradient(100deg,transparent 40%,#fff9 50%,transparent 60%) 130% 0/260% 100%;animation:isikgec 4.2s 1.2s infinite;pointer-events:none}@keyframes isikgec{0%{background-position:130% 0}30%,100%{background-position:-60% 0}}
+.altinf{filter:url(#altinla) drop-shadow(0 6px 5px #7a4a0a66)}
+.hale{left:3px;top:-52px;width:300px;height:300px;background:radial-gradient(circle,#FFEDB0 0,#FFE9A8aa 34%,transparent 66%)}
+.isinlar{animation:donis 40s linear infinite;transform-origin:50% 50%}@keyframes donis{to{transform:rotate(360deg)}}
+.uyelik3{left:0;right:0;text-align:center;font:600 14px/1.2 Inter;color:var(--s)}
+.gokler{inset:0;background:linear-gradient(#8CC3E6,#C6E2EA 46%,#FFE6C8 78%,#ffe6c800)}
+.ucuc{animation:sal 4.5s ease-in-out infinite}
+/* üye: kart çerçevesi ve askı altın */
+.yuz{transition:box-shadow .9s .5s}
+.tel.pro .yuz{box-shadow:0 0 0 3px #DDAA48,0 4.5px 0 #A8722A,0 26px 38px -10px #4a2c1466,0 8px 14px #4a2c1426}
+.altinip{clip-path:inset(100% 0 0 0);transition:clip-path 1.1s .35s ease-in-out}.pro .altinip{clip-path:inset(0)}.hemen .altinip,.hemen .yuz{transition:none}
+/* üye olma anı */
+.an .bekleyen{animation:cek .55s cubic-bezier(.4,0,.3,1)}@keyframes cek{35%{translate:0 -9px}60%{translate:0 5px}80%{translate:0 -2px}}
+.an .kocan{animation:kop 1.15s .55s cubic-bezier(.5,0,.8,.6) forwards;transform-box:fill-box;transform-origin:0 100%}@keyframes kop{22%{transform:rotate(11deg)}36%{transform:rotate(9deg) translate(4px,0)}100%{transform:rotate(48deg) translate(60px,170px);opacity:0}}
+.an .yaldizla{animation:yal 1.15s .6s ease-in-out both}@keyframes yal{from{clip-path:inset(-20px 110% -20px -20px)}to{clip-path:inset(-20px -20px -20px -20px)}}
+.an .altinla{animation:dolalt 1.05s .95s ease-out both}@keyframes dolalt{from{clip-path:circle(0 at 50% 86%)}to{clip-path:circle(120% at 50% 86%)}}
+.an .belir{animation:belirs .8s 1.1s both}@keyframes belirs{from{opacity:0}}
+.an .sevinc{animation:sevin .8s 1.75s cubic-bezier(.3,.7,.4,1)}.an .altinla.sevinc{animation:dolalt 1.05s .95s ease-out both,sevin .8s 1.9s cubic-bezier(.3,.7,.4,1)}
+.an .katlan{animation:katla .75s .55s cubic-bezier(.5,0,.7,1) forwards}@keyframes katla{40%{transform:rotate(-6deg) perspective(500px) rotateX(58deg)}75%{transform:rotate(-12deg) perspective(500px) rotateX(70deg) rotateY(38deg) scale(.6)}100%{transform:rotate(-14deg) scale(.32);opacity:0}}
+.an .gidiyor{animation:git .4s .8s forwards}@keyframes git{to{opacity:0;translate:0 -12px}}
+.an .gelen{animation:gelir 1.55s 1.2s cubic-bezier(.35,0,.25,1) both}@keyframes gelir{0%{transform:translate(0,46px) scale(.3);opacity:0}18%{opacity:1}48%{transform:translate(215px,-120px) scale(.8) rotate(-14deg)}49%{transform:translate(-290px,70px) scale(.8) rotate(-10deg)}100%{transform:none}}
+.konfeti{position:absolute;z-index:8;pointer-events:none}
+.hayvanlar{display:flex;justify-content:center;gap:4px;margin:10px 0 4px}.hayvanlar button{border-radius:12px;padding:5px 7px}.hayvanlar button[aria-pressed=true]{background:#fff}.hayvanlar svg{display:block}
+.yanyana .oynat{background:#1F4B3C}.yanyana .oynat:hover{background:#17392e}.yol h2 em{background:#1F4B3C}
+.yanpan .adim{margin-bottom:20px}.yanpan h3{margin-top:14px}

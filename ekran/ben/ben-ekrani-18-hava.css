@@ -1,0 +1,49 @@
+/* altı hava: ayarların dizilişi hepsinde aynı, renk ve resim değişir */
+#dizi{flex-wrap:wrap;max-width:1240px;margin:0 auto}
+.yol h2{margin-top:10px}.yol>p{min-height:68px}
+.hv{position:relative;height:100%;overflow:hidden;color:var(--y,#2A1A1F)}
+.hv .resim{display:block;position:absolute;inset:0 0 auto;width:306px;height:262px;text-align:left}.hv .resim>svg{position:absolute;left:0;top:0;overflow:visible}.yol h2 em{white-space:nowrap}
+.hv h3{position:absolute;font:29px/1.05 Fr;letter-spacing:-.01em}
+.hv .cagri{position:absolute;font:700 15px/1 Inter;padding:12px 17px;border-radius:21px;background:var(--db,#E8B04B);color:var(--dy,#2A1A1F);box-shadow:0 2.5px 0 var(--dg,#B9822B);white-space:nowrap}
+.hv .uyeyim{position:absolute;font:600 14px/1.2 Inter;opacity:.85}
+.ucay{position:absolute;left:12px;right:12px;top:266px;display:grid;grid-template-columns:1fr 1fr 1fr}
+.ucay button{text-align:center;font-size:12.5px;line-height:16px;color:var(--s,#6A5A5E);height:56px}.ucay button+button{border-left:1px solid var(--c,#2a1a1f1f)}
+.ucay b{display:block;font:22px/29px Fr;color:var(--y,#2A1A1F)}.ucay button:active b{scale:.92}
+.benim{position:absolute;left:14px;right:14px;top:334px;height:46px;border-radius:14px;background:var(--k,#ffffffa0);display:flex;align-items:center;gap:11px;padding:0 13px 0 7px;font-weight:600;font-size:14px}.benim i{margin-left:auto;font:700 18px Inter}
+.benim .kk{width:31px;height:34px}.hv .dip{color:var(--s,#6A5A5E)}
+.zipla{animation:zp .6s cubic-bezier(.3,.8,.4,1)}@keyframes zp{30%{translate:0 -13px}60%{translate:0 2px}}
+/* 1 gökyüzü */
+.gok{background:linear-gradient(#8CC3E6,#BFDFEB 30%,#FFE1C0 58%,#FFF7EA 72%);--y:#1D3A5F;--s:#4E6480;--k:#ffffffc4}
+.sal{animation:sal 4.5s ease-in-out infinite}@keyframes sal{50%{transform:translate(3px,-7px) rotate(-1.5deg)}}
+/* 2 altın arkadaş */
+.alt2{background:radial-gradient(90% 52% at 50% 27%,#FFF6D8,#FBEBC4 55%,#FFFBF1 100%);--y:#4A3005;--s:#7A6238;--k:#F9EBC8;--db:#5B3D0C;--dy:#FFF0BE;--dg:#2f1f04}
+.isilti{animation:isl 3.4s ease-in-out infinite}@keyframes isl{0%,100%{opacity:.15;scale:.7}50%{opacity:1;scale:1}}.isilti{transform-box:fill-box;transform-origin:center}
+/* 3 bileti tutan arkadaş */
+.nane{background:linear-gradient(#CFE8DA,#E9F5EC 58%,#FBFDF8);--y:#1F4B3C;--s:#4F6F62;--k:#ffffffd0}
+.bk{overflow:hidden;position:absolute;left:22px;top:117px;width:262px;height:128px;border-radius:14px;background:linear-gradient(90deg,#FFFDF7 69%,#F2C465 69%,#E8B04B);box-shadow:0 0 0 1.6px #2A1A1F,0 9px 14px -4px #1f4b3c55;rotate:-2.5deg}
+.bk::before,.bk::after{content:"";position:absolute;left:calc(69% - 8px);width:16px;height:9px;background:#DCEEE3;box-shadow:inset 0 0 0 1.6px #2A1A1F}.bk::before{top:-2px;border-radius:0 0 9px 9px;border-top:3px solid #DCEEE3}.bk::after{bottom:-2px;border-radius:9px 9px 0 0;border-bottom:3px solid #DCEEE3}
+.bk .delik{position:absolute;left:69%;top:12px;bottom:12px;border-left:2.4px dotted #2A1A1F99}
+.bk small{position:absolute;left:16px;top:15px;font:600 12px Inter;color:#4F6F62}.bk b{position:absolute;left:15px;top:29px;white-space:nowrap;font-family:Fr;font-weight:400;line-height:1.2;color:#1F4B3C}
+.bk .rota{position:absolute;left:14px;top:70px;width:154px;height:50px;overflow:visible}
+.bk .kc{position:absolute;right:0;width:81px;top:20px;text-align:center;font:700 13px/1.15 Inter;color:#2A1A1F}.bk .kc em{display:block;font:38px/.95 Fr;font-style:normal}
+/* 4 uçak postası */
+.posta{background:repeating-linear-gradient(135deg,#D8574E 0 13px,#FFFBF0 13px 26px,#3B6EA8 26px 39px,#FFFBF0 39px 52px);--y:#1F3F6E;--s:#5B6B80;--k:#EAF1F7;--db:#1F4A8C;--dy:#fff;--dg:#12305e}
+.posta::before{content:"";position:absolute;inset:11px;border-radius:15px;background:#FFFBF0}
+.posta .el{position:absolute;left:28px;font:20px/1.3 Kalam;color:#1F4A8C;text-align:left}
+.posta .ucay{left:18px;right:18px}.posta .benim{left:22px;right:22px}.posta .dipte{bottom:15px}.posta .dip{gap:10px;font-size:12px}
+/* 5 gece */
+.gc{background:radial-gradient(120% 60% at 50% 22%,#35528A,#1B2C54 62%,#15224A);--y:#FFF3D6;--s:#B9C5E2;--k:#ffffff1c;--c:#ffffff2e}
+.gc .dip .sil{color:#FFB3A8}.yz{animation:yz 3s ease-in-out infinite}@keyframes yz{50%{opacity:.45}}
+/* 6 kabartma */
+.kb{background:#FAF6EE;--k:#F1EADD;--db:transparent;--dy:#4A3005;--dg:transparent}
+.kb .cagri{box-shadow:inset 0 0 0 1.8px #C99A45}
+.yaldiz{background:linear-gradient(100deg,#9A6A1E,#E6BE62 24%,#B27E2A 44%,#F2D58A 60%,#A8722A 82%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:9px}
+/* 2. sekme */
+.buyukyol{display:flex;gap:56px;align-items:center;justify-content:center;flex-wrap:wrap}.buyukyol .yer{zoom:.94}
+.yanpan{width:390px}.yanpan h2{font:25px/1.2 Fr;margin-bottom:8px}.yanpan p{color:#46383c;margin-bottom:16px}
+.yanpan .adim{display:grid;gap:8px;margin-bottom:26px}.yanpan .adim button{background:#1F4B3C;color:#fff;font-weight:700;font-size:16px;border-radius:11px;padding:12px 16px}.yanpan .adim button:hover{background:#17392e}.yanpan .adim button:disabled{opacity:.35;cursor:default}
+.yanpan .sec{flex-wrap:wrap;margin-bottom:6px}.yanpan .sec button{background:#fff}.yanpan .sec button[aria-pressed=true]{background:var(--ink)}.yanpan h3{font:700 16px Inter;margin:0 0 7px}
+.nefes svg{animation:nefes 2.6s ease-in-out infinite;transform-origin:50% 100%}@keyframes nefes{50%{transform:scale(1.03,.95)}}
+.bakin svg{animation:bakin 2.8s ease-in-out infinite;transform-origin:50% 100%}@keyframes bakin{0%,60%,100%{transform:none}70%{transform:translateY(-5px)}80%{transform:none}88%{transform:translateY(-3px)}}
+.sevin svg{animation:sevin .75s cubic-bezier(.3,.7,.4,1)}@keyframes sevin{25%{transform:translateY(-22px) rotate(-9deg)}50%{transform:translateY(0) scale(1.1,.9)}70%{transform:translateY(-9px) rotate(5deg)}}
+.takildi{animation:zip .5s cubic-bezier(.3,1.5,.5,1)}.t17 .alti-sira{gap:3.5px}.t17 .alti-sira u{height:22px}

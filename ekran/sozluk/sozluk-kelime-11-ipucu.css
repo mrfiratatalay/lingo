@@ -1,0 +1,19 @@
+/* Parmak değince broş basılır (üçünde de) */
+.bx:active .gul,.basili .by .gul{scale:.93!important}
+/* 1 canlı broş */
+.canli .takildi:not(.bacik) .gul svg{animation:kipir 4.4s 2.6s infinite}
+@keyframes kipir{0%,72%,100%{rotate:0deg;scale:1}78%{rotate:-7deg;scale:1.07}85%{rotate:6deg;scale:1.07}92%{rotate:-3deg;scale:1.03}}
+.canli .takildi:not(.bacik) .isik::after{animation:gec4 4.4s 2.6s infinite both}
+@keyframes gec4{0%,72%{transform:translateX(-420%) rotate(24deg)}94%,100%{transform:translateX(420%) rotate(24deg)}}
+.canli .bacik .kalip3{animation:cagir 1.9s 2.8s infinite ease-in-out}
+@keyframes cagir{50%{filter:drop-shadow(0 0 7px #E8B04B) brightness(1.03)}}
+/* 2 el */
+.el3{position:absolute;left:0;top:0;transform-origin:122px 44px;pointer-events:none;z-index:50;transition:opacity .22s;transform:translate(400px,980px)}.el3 svg{overflow:visible}
+.el3 .bel:not(.c-golge){--gx:7px;--gy:9px;--gb:9px}
+.iz3{position:absolute;left:-26px;top:-26px;width:52px;height:52px;border-radius:50%;border:3px solid #E8B04B;background:#E8B04B33;opacity:0;pointer-events:none;z-index:49}
+/* 3 boncuk */
+.boncuk{position:absolute;z-index:5;left:190px;top:8px;width:28px;height:28px;padding:0;border:2px solid var(--ink);border-radius:50%;background:radial-gradient(circle at 35% 28%,#FFF1C4,#EBB750 55%,#C9913A);display:grid;place-items:center;box-shadow:0 2px 0 var(--ink)}
+.boncuk::before{content:"";position:absolute;inset:-10px}
+.boncuk svg{width:18px;fill:none;stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;transition:rotate .45s cubic-bezier(.3,1.5,.5,1)}.bacik .boncuk svg{rotate:135deg}
+.kart[data-yuz="1"] .boncuk{display:grid}
+.bel{position:absolute;left:0;top:0;overflow:visible}.bel:not(.c-golge){filter:drop-shadow(var(--gx,7px) var(--gy,9px) var(--gb,9px) #2a1a1f55)}

@@ -1,0 +1,10 @@
+/* Yazı kalktı: uçak yolu kalemlerin altındaki bütün boşluğu alır (50 nokta) */
+#nokta{height:50px;bottom:83px}
+#nokta svg{position:absolute;inset:0;overflow:visible;pointer-events:none}
+.kon{stroke:#2A1A1F;stroke-width:1.500;stroke-linejoin:round}
+/* Kalem havalanınca masada kalan gölge */
+.kalem .yer{position:absolute;left:4px;bottom:-7px;width:34px;height:9px;border-radius:50%;background:#3b2414;filter:blur(3px);opacity:0}
+#uyari{position:absolute;left:50%;top:500px;translate:-50% 6px;padding:8px 14px;background:var(--kagit);border:2.5px solid var(--ink);border-radius:10px;box-shadow:0 3px 0 var(--ink);font-weight:800;font-size:14px;white-space:nowrap;opacity:0;transition:.25s;pointer-events:none}
+#uyari.acik{opacity:1;translate:-50% 0}
+nav .dene button{padding:6px 10px}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}

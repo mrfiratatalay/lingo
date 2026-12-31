@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=402">
+<title>Kalemler çağırır, uçak yolu gösterir</title>
+<link rel="stylesheet" href="masa/ogren-masasi-01-sayfa.css"><link rel="stylesheet" href="masa/ogren-masasi-01-masa.css"><link rel="stylesheet" href="masa/ogren-masasi-02-ince.css"><style>@font-face{font-family:Noteworthy;font-weight:300;src:url(../kaynak/yazi/Kalam-Light.ttf)}@font-face{font-family:Noteworthy;font-weight:400 900;src:url(../kaynak/yazi/Kalam-Regular.ttf)}</style><link rel="stylesheet" href="ortak.css"><link rel="stylesheet" href="masa/ek.css"></head><body><script>const EKRANIM="masa"</script><script src="kopru.js"></script>
+<nav>
+<h1>Kalemler çağırır, uçak yolu gösterir</h1>
+<p>Seçtiğin ikili. Şimdi hareketlerin tadını seçiyoruz.</p>
+<h3>Kalemler nasıl çağırsın?</h3><div class="liste" id="cagriListe"></div>
+<h3>Uçak nasıl uçsun?</h3><div class="liste" id="ucusListe"></div>
+<h3>Ne sıklıkta çağırsın?</h3><div class="dene" id="siklik"><button data-s="5">5 saniye</button><button data-s="8">8 saniye</button><button data-s="0">Girişte bir kez</button></div>
+</nav>
+<div id="yuva"><div id="tel"><div id="ekran">
+<div id="sahne"><div id="kayan"><div id="ahsap"></div>
+<section class="kose" id="desteKose"><div class="tuval">
+<div id="deste"></div><div id="kalemler"></div><div id="uyari">Önce “Yeni deste”ye dokun</div>
+</div><button class="centik sag" data-git="1"><b>›</b><span>Kavanoz</span></button></section>
+<section class="kose" id="kavanozKose"><div class="tuval"><div id="kavanoz"></div></div>
+<button class="centik sol" data-git="0"><b>‹</b><span>Deste</span></button></section>
+</div>
+<div id="nokta"></div>
+<div id="altBar"><span class="acik">Öğren</span><span>Pratik</span><span>Kelimeler</span><span>İlerleme</span></div>
+</div>
+<div id="durumCubugu"><span>09:41</span><i></i><span>▮▮▮</span></div>
+</div></div></div>
+<aside>
+<div id="cagriBilgi"></div><div id="ucusBilgi"></div>
+<h3>Dene</h3>
+<div class="dene"><button id="cagir">Şimdi çağır</button><button id="ucur">Uçağı uçur</button><button id="agir" aria-pressed="false">Ağır çekim</button><button id="yakin" aria-pressed="false">Yakından bak</button><button id="kilit" aria-pressed="false">Yarım deste hâli</button></div>
+<p class="not">Masayı yavaşça sağa sola çek: uçak parmağının ucunda. Yarıda bırakıp geri de dönebilirsin.</p>
+</aside>
+<script src="masa/ogren-masasi-01-masa.js"></script><script src="masa/ogren-masasi-02-cagri.js"></script><script src="masa/ogren-masasi-02-ucus.js"></script><script src="masa/ogren-masasi-02-sayfa.js"></script>
+<script src="masa/ek.js"></script></body></html>

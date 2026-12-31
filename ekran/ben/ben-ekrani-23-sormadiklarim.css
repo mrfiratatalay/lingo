@@ -1,0 +1,11 @@
+.yol>p{min-height:116px;margin-bottom:10px}
+.sec23{display:flex;flex-wrap:wrap;gap:6px;min-height:40px;margin-bottom:12px}
+.sec23 button{background:#fff;border-radius:9px;padding:8px 12px;font-weight:600;font-size:14.5px}.sec23 button[aria-pressed=true]{background:#1F4B3C;color:#fff}
+.bastan{display:inline-block;background:#1F4B3C;color:#fff;font-weight:700;border-radius:9px;padding:10px 18px;margin-top:4px}
+/* telefonun kendi pencereleri */
+.perde{position:absolute;inset:0;z-index:20;background:#0006;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:10px 10px 26px;animation:perde .2s}@keyframes perde{from{opacity:0}}
+.perde>div{background:#F6F5F7;border-radius:16px;overflow:hidden}
+.perde button{display:block;width:100%;padding:17px;text-align:center;font:500 19px -apple-system,Inter;color:#0A6CFF;border-top:1px solid #0002}.perde button:first-child{border-top:0}.perde .kirmizi{color:#D92D20}
+.perde h4{font:700 20px -apple-system,Inter;padding:20px 20px 4px}.perde p{font:16px/1.4 -apple-system,Inter;color:#555;padding:0 20px 18px}
+.kaldir-yazi{display:block;margin:9px auto 0;font-weight:600;font-size:14px;color:#1F4B3C;text-decoration:underline}
+.sec-sinav{font-size:16px!important;line-height:19px!important;color:var(--bordo)!important}

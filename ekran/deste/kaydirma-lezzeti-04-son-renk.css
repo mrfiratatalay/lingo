@@ -1,0 +1,8 @@
+.takim{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--ink);border-radius:12px;padding:10px;margin-bottom:10px}
+.takim[aria-pressed=true]{background:var(--ink);color:#fff}
+.takim b,.takim small,.grup>b,.grup small{display:block}.takim small{font-size:14px;color:var(--soluk)}.takim[aria-pressed=true] small{color:#E9DCD3}
+.uclu{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:8px}
+.uclu i{height:46px;border-radius:7px;background:linear-gradient(100deg,var(--a) 30%,var(--b) 78%)}
+#izgara{grid-template-columns:repeat(auto-fit,472px);gap:30px 34px}
+.grup{background:none;border:0;text-align:left;padding:0;width:472px;font-size:17px}.grup small{font-weight:400;font-size:14px;color:var(--soluk);margin-bottom:10px}
+.grup>div{display:flex;gap:16px;padding:6px}.grup .cerceve{display:block;width:142px;height:307px}.grup .tel{transform:scale(.36);pointer-events:none}

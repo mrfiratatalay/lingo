@@ -1,0 +1,42 @@
+@font-face{font-family:FrT;src:url(../../kaynak/yazi/Fraunces-Text-Regular.ttf)}@font-face{font-family:KalamL;src:url(../../kaynak/yazi/Kalam-Light.ttf)}
+/* Öğren kartının aynısı (docs/sozluk-kelime/01-kart.css), yalnız .kart12 içinde geçerli. */
+.kart12{position:absolute;left:20px;top:30px;width:353px;height:610px;border:2px solid var(--ink);border-radius:26px;background:#fff;box-shadow:0 6px 0 var(--ink),0 26px 34px #3b241459;cursor:pointer;color:var(--ink);text-align:left;pointer-events:auto;scale:.92;touch-action:none;user-select:none}
+.kart12{
+.yuz{padding:18px 20px 22px;height:100%;overflow:auto;scrollbar-width:none;border-radius:24px}
+svg.cizim{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sira{display:flex;gap:10px;align-items:center}
+.hap{display:flex;gap:7px;align-items:center;height:42px;border:1.5px solid var(--ink);border-radius:30px;padding:0 12px 0 4px;font:700 13px Inter;margin-right:auto}
+.hap svg{width:33px;height:33px;border-radius:50%;border:1.5px solid var(--ink)}
+.hap em{font:700 14px Inter;color:var(--soluk)}
+.tus{width:42px;height:42px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:#fff;padding:0;color:var(--ink)}
+.tus svg{width:20px}.tus.dolu{color:var(--bordo)}.tus.dolu svg{fill:currentColor}
+.soz{font:46px/1.12 Fr;color:var(--bordo);margin:12px 0 6px}
+.okunus{font-size:15px;color:var(--soluk)}
+.cizgi{height:2px;background:var(--gul);margin:11px 0}
+.bas{font:800 11px Inter;letter-spacing:1.1px;color:#A0647A;margin:13px 0 6px}
+.bas::before{content:"";display:inline-block;width:14px;height:2.5px;border-radius:2px;background:#C98DA0;margin-right:7px;vertical-align:middle}
+.hal{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid var(--ink);border-radius:12px;font:700 14px Inter}
+.hal div{padding:5px 2px;text-align:center;border-left:1px solid #F0DCE2}.hal div:first-child{border:0}
+.hal i{display:block;font:800 10px Inter;color:#A0647A;letter-spacing:.6px}.hal small{display:block;font-weight:400;font-size:12px;color:var(--soluk)}
+.no{display:grid;grid-template-columns:20px 1fr;margin:4px 0}.no>b{font:700 13px/26px Inter;color:var(--soluk)}
+.tanim{font:16.4px/1.5 FrI}
+.kalip{font:17px/1.55 FrT;list-style:none;padding:0;color:var(--ink)}.kalip li{padding-left:16px;position:relative}
+.kalip li::before{content:"•";position:absolute;left:0}
+.kalip b,.ornek b{font-family:Fr;font-weight:400}
+.ornek{border-left:2px solid #EBDDE2;padding-left:13px;color:#5A4B50;font:17px/1.42 FrT}
+.kalem{font:17px/1.4 KalamL;color:var(--mavi)}
+.silik{font:20px Fr;color:#2a1a1f66;margin-bottom:5px}
+.cevap{font:22px/1.28 Fr;color:var(--bordo)}.cevap.tek{font-size:38px;line-height:1.15}
+.altsekme{display:flex;border-bottom:2px solid var(--gul);margin:14px -6px 0}
+.altsekme button{border:0;background:none;padding:8px 10px;font:700 14px Inter;color:var(--soluk);margin-bottom:-2px;border-bottom:2.5px solid #0000}
+.altsekme [aria-pressed=true]{color:var(--ink);border-color:var(--bordo)}
+.ikili{display:grid;grid-template-columns:1fr 1fr;gap:18px}.ikili p{font:16px/1.35 Fr;border-bottom:1px solid #EFE6E8;padding:5px 0}
+.ikili .kalem{display:block;font-size:15px}
+}
+/* Kart açıkken: sayfa küçülüp masaya iner, kavanozun yerinde durur. */
+.kartta .kav{opacity:0!important}.kartta .ay9{opacity:.05!important}.ust>.kag{transition:transform .5s cubic-bezier(.3,.9,.3,1),opacity .3s}.kartta .kag .satir{pointer-events:none}.kag.masada{cursor:pointer}
+.acik9.kartta .k10.ay{transform:translateX(-40px)!important;pointer-events:none!important}.kartta .k10.sayfa{transform:none!important;transition:transform .34s .26s cubic-bezier(.2,1.2,.4,1)!important;pointer-events:auto!important}
+.kag.deste12{box-shadow:none;transition:none}.deste12>canvas{position:absolute;inset:0;transition:opacity .3s;box-shadow:0 26px 40px #3b24146b}.deste12.kartli>canvas{opacity:0}.deste12 .kart12{scale:.875;left:-15.5px;top:-55px;box-shadow:0 5px 0 var(--ink)}.deste12 .kart12:not(.ustte){pointer-events:none}
+.dinle12{position:absolute;right:30px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--bordo);background:var(--gul);pointer-events:none;animation:dinle12 1.5s both}.dinle12 svg{width:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}@keyframes dinle12{0%{opacity:0;scale:.6}14%,75%{opacity:1;scale:1}100%{opacity:0}}
+.soru legend{font-size:20px}
+.kart12 .yuz{padding:16px 20px 6px}.kart12 .kalem{line-height:1.27}

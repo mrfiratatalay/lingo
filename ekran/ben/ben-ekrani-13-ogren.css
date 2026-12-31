@@ -1,0 +1,7 @@
+.ok10{left:0;top:0;transition:transform .62s cubic-bezier(.5,.05,.2,1);pointer-events:none;line-height:0}
+.ok10 svg{overflow:visible;transition:rotate .5s .1s}.ok10 path{fill:none;stroke:var(--bordo);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.takvimde .ok10 svg{rotate:180deg}
+.ders{position:absolute;left:0;top:0;width:0;height:0;z-index:30;opacity:0;pointer-events:none;transition:translate .8s cubic-bezier(.45,.05,.2,1),opacity .3s}
+.ders.gorun{opacity:1}.ders svg{position:absolute;left:0;top:0;transform-origin:122px 44px;transform:translate(-122px,-44px) scale(.5) rotate(-16deg);transition:transform .2s;overflow:visible}
+.ders.basti svg{transform:translate(-122px,-44px) scale(.465) rotate(-16deg)}
+.ders-golge{position:absolute;translate:9px 13px;transition:translate .2s;opacity:.8}.ders.basti .ders-golge{translate:3px 4px}

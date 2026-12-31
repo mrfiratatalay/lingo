@@ -1,0 +1,11 @@
+/* Renk takımı: broş, düğme ve zemin birlikte seçilir */
+#uc{gap:30px}
+.ercik{opacity:0}.kart[data-yuz="1"] .yuz{padding-top:38px}
+.ekran.sicak{background:radial-gradient(circle at 30% 6%,#FFFDF6,var(--z1) 50%,var(--z2))}
+.gul .sayi{fill:var(--ink)}
+/* Düğme kartın alt kenarı */
+.kart .yuz{height:calc(100% - 58px);border-radius:24px 24px 0 0}
+.kart>.coz{position:absolute;left:0;right:0;bottom:0;width:auto;height:58px;border:0;border-top:2px solid var(--ink);border-radius:0 0 23.500px 23.500px;box-shadow:none;background:var(--dz);color:var(--dy);padding:0 20px}
+.kart>.coz:active{translate:none;filter:brightness(.95)}
+/* Tek uzun kelime karttan taşmasın */
+.kart .soz{font-size:var(--soz,46px)}

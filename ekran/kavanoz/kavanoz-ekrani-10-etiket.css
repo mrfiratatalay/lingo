@@ -1,0 +1,5 @@
+.etk{position:absolute;left:0;top:0;transform-origin:170px 250px;overflow:visible}.dol{display:block}.etk .kalem,.e-kalem .etk .baski{display:none}.e-kalem .etk .kalem{display:inline}
+.tel1 .k10{left:-2px;top:672px;width:33px;height:116px;border:2.4px solid var(--ink);border-radius:0 12px 12px 0;background:#fffdf7f2;color:#3B2414;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;z-index:7;transform:translateX(-40px);transition:transform .28s ease-in;pointer-events:none}
+.k10 span{writing-mode:vertical-rl;rotate:180deg;font:800 10.5px Inter;letter-spacing:1px}
+.tel1:not(.acik9) .deste,.kapan9 .deste,.acik9:not(.kapan9):not(.okuyor) .kavanoz.k10,.okuyor .k10.ay{transform:none!important;transition:transform .34s .26s cubic-bezier(.2,1.2,.4,1)!important;pointer-events:auto!important}
+.k10:after{content:"";position:absolute;inset:-6px -12px -6px 0}

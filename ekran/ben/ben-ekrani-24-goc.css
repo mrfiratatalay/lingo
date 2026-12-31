@@ -1,0 +1,28 @@
+.s24{position:relative;width:306px;height:222px;cursor:pointer;touch-action:none}.s24>*{position:absolute;left:0;top:0}
+.s24 svg{overflow:visible;display:block}
+.s24 .goc{width:152px;height:152px;transform-origin:0 0;pointer-events:none;will-change:transform}
+.s24 .goc>*{position:absolute;inset:0}
+.s24 .ustu{filter:drop-shadow(0 3px 2px #4a2c1440)}
+.s24.basili .goc{filter:brightness(.97)}.s24.basili .ustu .ruh{scale:.965}.ruh{transition:scale .14s;transform-origin:50% 100%}
+.t24{transform-box:fill-box;transform-origin:center;transition:transform .15s}.t24.secili{transform:scale(1.13);filter:drop-shadow(0 3px 3px #4a2c1466)}
+.s24 text{font:600 11.5px Inter;fill:#2a1a1fcc;text-anchor:middle}.s24 text.ak{fill:#fff}.s24 .hf text{font-size:11px;fill:var(--soluk)}.s24 .hf .sutun{font-weight:800;font-size:12.5px;fill:var(--ink)}
+.ad24,.oz24,.ok24{transform-origin:0 0;white-space:nowrap;pointer-events:none}
+.gecer .ad24,.gecer .oz24,.gecer .ok24{transition:transform .62s cubic-bezier(.5,.05,.2,1),opacity .3s}
+.ad24{font:35px/1.1 Fr;letter-spacing:-.01em}.oz24{font-size:16px;font-weight:600;line-height:1.35}.oz24.sayi24{font:19px/1.2 Fr;color:var(--bordo)}
+.ok24 path{fill:none;stroke:var(--bordo);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ok24 svg{transition:rotate .5s .1s}.acik24 .ok24 svg{rotate:180deg}
+/* uyku ve uyanış */
+/* büyük rozet ezilmez; uyuyan yalnız belli belirsiz nefes alır */
+.hep24 .ruh,.yatar24.kondu24 .ruh{animation:nef24 3.4s ease-in-out infinite}@keyframes nef24{50%{transform:scaleY(.975)}}
+.hep24:not(.acik24) .ruh{animation-name:nefB}@keyframes nefB{50%{transform:scaleY(.991)}}
+.nefessiz .ruh{animation:none!important}
+/* göz kapağı: yatınca yavaşça kapanır, dokununca hemen açılır, rozetken arada bir kırpar */
+.goz24{opacity:0;transition:opacity .12s}.yatar24.kondu24 .goz24{opacity:1;transition:opacity .5s .3s}
+.s24:not(.acik24) .goz24{animation:kirp 5.2s 1.2s linear infinite}@keyframes kirp{0%,95.5%,100%{opacity:0}96.5%,98.5%{opacity:1}}
+.sevin24 .ruh{animation:sevin .8s cubic-bezier(.3,.7,.4,1)}
+.kondu .goc.ustu .ruh{animation:kondu .3s ease-out}@keyframes kondu{40%{transform:scale(1.03,.95)}}.kondu.yatar24 .ruh,.kondu.hep24 .ruh{animation:kondu .3s ease-out,nef24 3.4s .5s ease-in-out infinite!important}.kondu.nefessiz .ruh{animation:kondu .3s ease-out!important}
+.otur24 .tam24{animation:otur24 .34s ease-out}@keyframes otur24{0%{transform:scale(1.03)}55%{transform:scale(.99)}100%{transform:none}}
+.doldu24{animation:dolk .45s cubic-bezier(.3,1.5,.5,1)}
+.sira span{cursor:pointer}.sira span.bakilan::after{content:"";position:absolute;left:21px;bottom:0;width:5px;height:5px;border-radius:50%;background:var(--bordo)}.sira span:not(.bakilan)::after{display:none}
+#ara .bastan{margin:4px 5px 0}#ara .bastan+.bastan{background:#fff;color:var(--ink)}
+/* ilk sayfa: takvim ekrana sığsın */
+#dizi:not(:has(.buyukyol)) .yol{--o:.68;width:330px}#dizi:not(:has(.buyukyol)) .yol>p{min-height:96px}#dizi:not(:has(.buyukyol)) .sec23{display:none}#dizi:not(:has(.buyukyol)){padding-top:6px;gap:60px}

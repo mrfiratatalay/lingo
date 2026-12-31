@@ -1,0 +1,19 @@
+/* 5. tur: ince */
+.e5{background:var(--z5)!important;color:var(--i5)}.e5 .durum{color:var(--i5)}.e5 .durum svg{fill:currentColor}.e5 .sekme{color:var(--ink)}.e5 .kelimeEk{color:var(--ink)}
+.d5{position:absolute;inset:0}.d5 .kay3{isolation:isolate;overflow-x:hidden}.d5 canvas{z-index:1}.ic5b{position:relative;z-index:2}
+.sis5{position:absolute;inset:0;height:142px;background:var(--z5);background-size:100% 784px;mask:linear-gradient(#000 82%,#0000);pointer-events:none;z-index:3}
+.bas5{position:absolute;z-index:10;left:30px;right:60px;top:58px;height:72px;display:flex;align-items:baseline;gap:14px;cursor:text}.bas5 b{font:74px/72px Fr;color:var(--v5)}
+.bas5 input{flex:1;min-width:0;border:0;outline:0;background:none;padding:0;font:19px FrI;color:var(--i5);user-select:text;-webkit-user-select:text;caret-color:var(--v5)}.bas5 input::placeholder{color:var(--s5);opacity:.85}
+.bas5.dolu5 b{display:none}.bas5.dolu5 input{font:50px/72px Fr;color:var(--v5)}.bas5.yok input{opacity:.45}.bas5 button{border:0;background:none;color:var(--s5);font-size:26px;width:40px;height:44px}
+.s5{position:absolute;border:0;background:none;padding:0;text-align:left;color:var(--i5)}.s5 b{display:inline-block;font:24px/1.2 FrT;white-space:nowrap}.s5 span{display:block;font:14px/1.4 Inter;color:var(--s5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.s5:active b{color:var(--v5)}
+.b5{position:absolute;scale:0;rotate:-70deg;transition:scale .5s cubic-bezier(.3,1.6,.5,1),rotate .6s cubic-bezier(.2,.9,.3,1)}.ac5 .b5{scale:1;rotate:var(--sal,0deg)}.b5 .mini{filter:drop-shadow(0 2px 3px #3b1c0a45)}
+.k5 .kok3{stroke:var(--d5);stroke-width:1.8}.k5 .h3 text{font:600 11px Inter;fill:var(--s5)}.k5 .acan3 text{fill:#2A1A1F;font-size:15px}.k5 .mini{overflow:visible}.k5 .tut3{width:48px}
+.zemin5{position:absolute;inset:0;background:var(--z5)}
+/* sarkan */
+.d-sarkan .s5:nth-child(-n+3){text-align:center}.d-sarkan .s5:nth-child(-n+3) .b5{position:relative;left:auto!important;display:block;margin:0 auto 8px;transform-origin:50% -40px}.d-sarkan .s5:nth-child(-n+3) .b5+b{max-width:100%;font-size:21px}.d-sarkan .s5:nth-child(-n+3) span{font-size:13px}
+.d-sarkan .s5:nth-child(1) .b5+b{font-size:26px}
+/* orta */
+.d-orta .s5 b{font-size:21px}.d-orta .s5 span{font-size:13px}
+/* renk düğmesi */
+.dugme4 i{border-color:#0003}
+.d-sarkan .s5:nth-child(-n+3) span{white-space:normal;line-height:1.3}

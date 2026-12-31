@@ -1,0 +1,31 @@
+@font-face{font-family:Fr;src:url(../../kaynak/yazi/Fraunces-Bold.ttf)}
+@font-face{font-family:FrI;src:url(../../kaynak/yazi/Fraunces-Text-Italic.ttf)}
+@font-face{font-family:Kalam;src:url(../../kaynak/yazi/Kalam-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:400;src:url(../../kaynak/yazi/Inter-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:700;src:url(../../kaynak/yazi/Inter-Bold.ttf)}
+@font-face{font-family:Inter;font-weight:800;src:url(../../kaynak/yazi/Inter-ExtraBold.ttf)}
+:root{--ink:#2A1A1F;--bordo:#7A1F3D;--hardal:#E8B04B;--gul:#F0DCE2;--soluk:#6A5A5E;--yesil:#2F8A5E;--mavi:#1F4A8C}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.5 Inter,sans-serif;color:var(--ink);background:#FBF5EC;display:grid;grid-template-columns:minmax(250px,330px) auto minmax(240px,330px);justify-content:center;gap:36px;padding:20px 28px;height:100vh}
+button,input{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mavi);outline-offset:2px}
+nav,aside{overflow:auto;max-height:calc(100vh - 40px);padding:4px 6px}
+h1{font:26px/1.2 Fr;text-wrap:balance;margin-bottom:8px}
+nav>p{color:var(--soluk);margin-bottom:14px}
+#liste button{display:grid;grid-template-columns:30px 1fr;width:100%;text-align:left;background:none;border:0;border-top:1px solid #E4D8C8;padding:9px 8px;font-weight:700}
+#liste button span{color:var(--soluk);font-weight:400;font-variant-numeric:tabular-nums}
+#liste button:hover{background:#F5EBDC}
+#liste button[aria-pressed=true]{background:var(--bordo);color:#fff;border-radius:8px}
+#liste button[aria-pressed=true] span{color:#fff}
+h2{font:28px/1.2 Fr;margin:4px 0 8px}
+h3{font-size:15px;margin:22px 0 6px}
+dl{margin:14px 0}dt{font-weight:700;margin-top:8px}dd{margin:0;color:var(--soluk)}
+ul{padding-left:18px;color:var(--soluk)}
+#durum{min-height:46px;color:var(--mavi)}
+#oynat{background:var(--ink);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:700}
+fieldset{border:0;padding:0;margin:16px 0 10px}legend{margin-bottom:6px}
+#sure{display:flex;gap:6px}
+#sure button{width:48px;height:38px;border:1.5px solid var(--ink);border-radius:9px;background:#fff}
+#sure button[aria-pressed=true]{background:var(--ink);color:#fff}
+@media(max-width:1000px){body{grid-template-columns:1fr auto;height:auto}aside{grid-column:1/-1;max-height:none}#yuva{position:sticky;top:10px;align-self:start}}
+@media(max-width:680px){body{grid-template-columns:1fr;padding:14px}nav{max-height:none}#yuva{position:static;justify-self:center}}

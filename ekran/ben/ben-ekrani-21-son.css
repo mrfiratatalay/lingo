@@ -1,0 +1,22 @@
+.yol>p{min-height:92px}
+/* simge */
+.ayar>svg{display:none}.ayar:not(.bitti){display:none}.ayar.bitti{background:#1F4B3C}
+.ikon{position:absolute;z-index:6;width:52px;height:58px;right:12px;top:54px;display:grid;place-items:center;pointer-events:auto}.duzende .ikon{opacity:0;pointer-events:none}
+.ikon:active>*{scale:.9}.ikon>*{transition:scale .15s}
+.kkart{position:relative;width:35px;height:47px;perspective:300px;rotate:7deg;margin-top:9px}
+.kkart>svg{position:absolute;left:3px;top:-15px;width:29px;overflow:visible}
+.kkart .cv{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .62s cubic-bezier(.4,.1,.2,1.12)}.tel:not(.arka) .kkart .cv{transform:rotateY(180deg)}
+.kkart .cv>span{position:absolute;inset:0;border-radius:7px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 0 0 1.3px #2A1A1F,0 3px 5px #4a2c1440}.pro .kkart .cv>span{box-shadow:0 0 0 1.8px #C9973F,0 3px 5px #4a2c1455}
+.kkart .cv>span:last-child{transform:rotateY(180deg);background:linear-gradient(#BFE2CF,#EAF6EE)}.kkart .harf{font-size:20px;padding:0 0 3px}.kkart .cv svg{display:block;width:100%;height:100%}
+.disli{width:47px;transition:rotate .7s cubic-bezier(.4,.1,.2,1.2),scale .15s!important;filter:drop-shadow(0 3px 2.5px #4a2c1455)}.arka .disli{rotate:135deg}
+.sus{left:232px;right:auto;top:62px;width:64px;height:66px;place-items:start}.sus svg{overflow:visible;width:64px;height:66px;filter:drop-shadow(0 3px 2.5px #4a2c1455)}.sus .sl{transform-origin:28px 14px;animation:sla 5s ease-in-out infinite}@keyframes sla{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+/* Pro ön yüz */
+.foil{background:linear-gradient(103deg,#7A4E12,#C6923A 26%,#8E611C 46%,#D9A948 64%,#7D5418 88%);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.on:has(.onp-yaldiz){background:linear-gradient(#FBEDC6,#FFFDF6 62%)}
+.onp-yaldiz .ad{padding:0 4px 9px 0;margin-bottom:-9px;width:max-content}
+.onp-yaldiz .harf{background:none;position:relative}.onp-yaldiz .kf{background:linear-gradient(135deg,#FFF6DB,#F3D695)}.onp-yaldiz .harf i{font-style:normal;padding:0 6px 14px;margin-bottom:-14px}
+.onp-yaldiz .kf .isikk{height:322px;-webkit-mask:none;mask:none}.onp-yaldiz .portre>path:first-child{fill:#F6DFA8}
+.onp .duzen-ad{color:#7D5418}
+.minib{display:block;width:62px;margin:0 0 5px -1px;overflow:visible;filter:drop-shadow(0 2px 2px #7a4a0a55)}
+.madal{position:absolute;right:16px;top:166px;width:78px;z-index:3;filter:drop-shadow(0 5px 4px #7a4a0a66);overflow:visible}
+.kbilet{position:absolute;right:19px;top:-7px;width:70px;z-index:3;transform-origin:50% 0;rotate:5deg;filter:drop-shadow(0 5px 4px #7a4a0a66);overflow:visible;animation:sla 6s ease-in-out infinite}

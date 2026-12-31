@@ -1,0 +1,24 @@
+html,body{background:#DDBB8B!important}
+main{display:block!important;margin:0;max-width:none}section,h2.ara,#kareler{display:none!important}
+#sahne{position:absolute;left:0;top:0;width:402px;height:874px}
+.cer{width:402px!important;height:874px!important;border-radius:0!important;box-shadow:none!important;background:linear-gradient(#E5C597,#D2A976)}
+.tel{height:848px!important}.tel:focus-visible{outline:0}
+/* soru sayfası */
+.sahife{position:absolute;inset:54px 0 18px 8px;transform-origin:0 50%;backface-visibility:hidden}
+.soru{inset:0!important;overflow:hidden}.soru .serit .x{cursor:pointer;padding:0;min-height:0;background:#fff}.soru .orta{position:relative;display:flex;flex-direction:column}
+.kay{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;margin:0 -6px;padding:2px 6px 20px;scrollbar-width:none}.kay::-webkit-scrollbar{display:none}
+.soru .yon{margin-bottom:12px;flex:none}.par{color:#6d6259;margin-bottom:20px;padding-bottom:18px;border-bottom:3px solid var(--r)}.par .bu{color:var(--m)}
+.soru .metin{line-height:1.5}.soru .sik{margin:12px 0 0}
+.soru .sik button{display:grid;grid-template-columns:34px 1fr;width:100%;border:0;border-radius:8px;background:none;box-shadow:none;padding:8px 0;min-height:42px;font:16.500px/1.45 Arial;align-items:start}
+.hf{position:relative;width:27px;height:27px;margin:-1px 0 0 -5px;display:grid;place-items:center;border-radius:50%}.secik .hf{background:var(--f)}.cevapli .hf{background:none}
+.hf svg{position:absolute;inset:-3px;width:33px;height:33px;overflow:visible;fill:none;stroke-width:2.600;stroke-linecap:round}.hf path{stroke-dasharray:1;animation:hal .42s both ease-out}@keyframes hal{from{stroke-dashoffset:1}}
+.yes{stroke:#2F8A5E}.kur{stroke:#5d544a}.dogruydu{font-weight:bold}
+.kelime{position:relative;border:0;padding:0 2px;margin:0 -2px;min-height:0;border-radius:0;font:inherit;font-weight:bold;color:var(--m);background:var(--f);display:inline}
+.kelime span{position:absolute;left:50%;bottom:calc(100% - 5px);transform:translateX(-50%) rotate(-2deg);white-space:nowrap;font:18px/1.2 Kalam;color:var(--k);-webkit-text-stroke:.5px var(--k);clip-path:inset(-4px 100% -4px 0);transition:clip-path .4s;background:#FFFEFCd9;padding:0 4px}.kelime.on span{clip-path:inset(-4px)}
+.dgm{flex:none;display:flex;gap:9px;padding:8px 0 9px}.dgm button{flex:1;min-height:46px;border:2.200px solid var(--m);border-radius:13px;box-shadow:0 4px 0 var(--m);background:#FFFEFC;font:bold 15px Arial;text-align:center;padding:0 8px}.dgm button:active{translate:0 3px;box-shadow:0 1px 0 var(--m)}
+.dgm .tk{background:var(--f)}.dgm .cvp{background:var(--m);color:#fff}
+/* kuru boya kutusu (84) */
+.kutu{position:relative;margin:14px 0 6px;touch-action:none;cursor:pointer}.kutu.bitti{touch-action:pan-y;cursor:default}.kutu p{position:relative;font:18.500px/1.52 Kalam;color:#3A3436;padding:10px 8px}
+.kutu b{font-weight:normal;color:var(--k);-webkit-text-stroke:.4px var(--k);background:linear-gradient(var(--f),var(--f)) no-repeat 0 50%/0 76%;padding:0 3px;margin:0 -3px}.kutu.acildi b{background-size:100% 76%;transition:background-size .5s cubic-bezier(.5,0,.2,1)}
+.kutu canvas{position:absolute;pointer-events:none;transition:opacity .6s}
+.soru:not(.cevapli) .sik mark{background:none!important;color:inherit;font-weight:inherit;box-shadow:none}.soru:not(.cevapli) .sik mark::before,.soru:not(.cevapli) .sik mark::after{display:none}
